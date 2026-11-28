@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- One casting originally cost 100 steel and a disposable mold. -->
   <Operation Class="PatchOperationRemove">
     <xpath>/Defs/RecipeDef[defName="Make_EngineAssemble_Steam"]/ingredients/li[filter/thingDefs/li="ComponentHeavyCasting"]</xpath>
   </Operation>

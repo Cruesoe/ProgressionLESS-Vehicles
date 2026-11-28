@@ -80,7 +80,6 @@
     </value>
   </Operation>
 
-  <!-- Swap only the engine ingredient after the base recipes are in place. -->
   <Operation Class="PatchOperationFindMod">
     <mods>
       <li>Engine Industries</li>

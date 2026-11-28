@@ -59,7 +59,6 @@
     </value>
   </Operation>
 
-  <!-- Add each engine gate at the first project on the branch that uses it. -->
   <Operation Class="PatchOperationAdd">
     <xpath>/Defs/ResearchProjectDef[
       defName="VVE_ComplexVehicles"

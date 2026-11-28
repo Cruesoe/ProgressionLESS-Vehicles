@@ -579,7 +579,6 @@
                 </Operation>
 <!-- ====================================================================================================================== -->
 
-  <!-- Merged Tier 3 projects: descriptions, links to the removed projects, then the removed projects -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ResearchProjectDef[defName="VVE_ClassicCars"]/description</xpath>
     <value>
