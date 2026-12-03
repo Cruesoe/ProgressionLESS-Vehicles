@@ -34,7 +34,6 @@
                     </value>
                 </Operation>
 
-                <!-- Reuse Combat vehicles for the Bulldog's Medium tank research. -->
                 <Operation Class="PatchOperationReplace">
                     <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]/label</xpath>
                     <value><label>Medium tank</label></value>

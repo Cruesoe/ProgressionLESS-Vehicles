@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Change the ingredient only; keep its count and the rest of the recipe. -->
   <Operation Class="PatchOperationSequence">
     <operations>
-      <!-- EngineLight -->
       <li Class="PatchOperationSetName">
         <xpath>/Defs/Vehicles.VehicleBuildDef[
           defName="VVE_BangBus_Blueprint"
@@ -22,7 +20,6 @@
         ]/costList/VVE_EngineBlock</xpath>
         <name>EngineLight</name>
       </li>
-      <!-- EngineMedium -->
       <li Class="PatchOperationSetName">
         <xpath>/Defs/Vehicles.VehicleBuildDef[
           defName="VVE_Mosquito_Blueprint"
@@ -34,7 +31,6 @@
         ]/costList/VVE_EngineBlock</xpath>
         <name>EngineMedium</name>
       </li>
-      <!-- EngineHeavy -->
       <li Class="PatchOperationSetName">
         <xpath>/Defs/Vehicles.VehicleBuildDef[
           defName="VVE_Bulldog_Blueprint"
@@ -52,7 +48,6 @@
     </mods>
     <match Class="PatchOperationSequence">
       <operations>
-        <!-- EngineMedium -->
         <li Class="PatchOperationSetName">
           <xpath>/Defs/Vehicles.VehicleBuildDef[
             defName="VVE_Lightning_Blueprint"
@@ -61,7 +56,6 @@
           ]/costList/VVE_EngineBlock</xpath>
           <name>EngineMedium</name>
         </li>
-        <!-- EngineHeavy -->
         <li Class="PatchOperationSetName">
           <xpath>/Defs/Vehicles.VehicleBuildDef[
             defName="VVE_Badger_Blueprint"
@@ -72,7 +66,6 @@
           ]/costList/VVE_EngineBlock</xpath>
           <name>EngineHeavy</name>
         </li>
-        <!-- EngineTurbine -->
         <li Class="PatchOperationSetName">
           <xpath>/Defs/Vehicles.VehicleBuildDef[
             defName="VVE_Cherokee_Blueprint"
