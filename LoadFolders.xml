@@ -15,7 +15,8 @@
     <li IfModActive="oskarpotocki.vanillavehiclesexpandedtier3">Common/Mods and Shit/VVE Tier 3</li>
     <li IfModActive="OELS.VehicleMapFramework,OELS.VehicleMapFramework.dev">Common/Mods and Shit/Vehicle Map Framework</li>
     <li IfModActive="OELS.MapVehicles.OceanExpansion">Common/Mods and Shit/Ocean Expansion</li>
-    <!-- <li IfModActive="jahv.spacervehicleshal.continued">Common/Mods and Shit/Titan Vehicles</li> -->
+    <li IfModActive="jahv.spacervehicleshal.continued,zal.spacervehicleshal" IfModActiveAll="aoba.motorization.engine">Common/Mods and Shit/Titan Vehicles + Engine Industries</li>
+    <li IfModActive="jahv.spacervehicleshal.continued,zal.spacervehicleshal">Common/Mods and Shit/Titan Vehicles</li>
     <li IfModActive="he.fbbus">Common/Mods and Shit/HE-Ford B700 Bus 87</li>
     <li IfModActive="killerbot.subaruforester">Common/Mods and Shit/GTek Subaru Forester</li>
     <li IfModActive="he.ct">Common/Mods and Shit/HE-Chevrolet Tahoe 07</li>
@@ -38,7 +39,8 @@
     <li IfModActive="oskarpotocki.vanillavehiclesexpandedtier3">Common/Mods and Shit/VVE Tier 3</li>
     <li IfModActive="OELS.VehicleMapFramework,OELS.VehicleMapFramework.dev">Common/Mods and Shit/Vehicle Map Framework</li>
     <li IfModActive="OELS.MapVehicles.OceanExpansion">Common/Mods and Shit/Ocean Expansion</li>
-    <!-- <li IfModActive="jahv.spacervehicleshal.continued">Common/Mods and Shit/Titan Vehicles</li> -->
+    <li IfModActive="jahv.spacervehicleshal.continued,zal.spacervehicleshal" IfModActiveAll="aoba.motorization.engine">Common/Mods and Shit/Titan Vehicles + Engine Industries</li>
+    <li IfModActive="jahv.spacervehicleshal.continued,zal.spacervehicleshal">Common/Mods and Shit/Titan Vehicles</li>
     <li IfModActive="he.fbbus">Common/Mods and Shit/HE-Ford B700 Bus 87</li>
     <li IfModActive="killerbot.subaruforester">Common/Mods and Shit/GTek Subaru Forester</li>
     <li IfModActive="he.ct">Common/Mods and Shit/HE-Chevrolet Tahoe 07</li>

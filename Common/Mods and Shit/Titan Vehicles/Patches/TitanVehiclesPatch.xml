@@ -1,209 +1,180 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Patch>              
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/label</xpath>
+    <value><label>super-heavy tanks</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/description</xpath>
+    <value><description>Build super-heavy tanks: one armed with several guns and a deployable low shield, and an assault model fitted with explosive-round miniguns and autocannons for fighting large groups.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/tab</xpath>
+    <value><tab>Vehicles</tab></value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_BattleTanks"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/prerequisites</xpath>
+      <value><prerequisites><li>VVE_BattleTanks</li><li>Fabrication</li></prerequisites></value>
+    </match>
+    <nomatch Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/prerequisites</xpath>
+      <value><prerequisites><li>VVE_CombatVehicles</li><li>Fabrication</li></prerequisites></value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/researchViewX</xpath>
+    <value><researchViewX>8.00</researchViewX></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/researchViewY</xpath>
+    <value><researchViewY>0.30</researchViewY></value>
+  </Operation>
 
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JASV_Superchief_Buildable"]/researchPrerequisites/li[.="JAHV_RE_Superchief"]</xpath>
+    <value><li>JAHV_RE_Warchief</li></value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Superchief"]</xpath>
+  </Operation>
 
-<!-- ALTER PROJECTS -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/label</xpath>
+    <value><label>heavy cargo helicopter</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/description</xpath>
+    <value><description>Build a heavy cargo helicopter based on old-world designs. It has no defensive weapons, but its large cargo bay can carry smaller vehicles.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/tab</xpath>
+    <value><tab>Vehicles</tab></value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_Cherokee"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/prerequisites</xpath>
+      <value><prerequisites><li>VVE_Cherokee</li><li>Fabrication</li></prerequisites></value>
+    </match>
+    <nomatch Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/prerequisites</xpath>
+      <value><prerequisites><li>Ferny_Helicopter</li><li>Fabrication</li></prerequisites></value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/researchViewX</xpath>
+    <value><researchViewX>4.00</researchViewX></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/researchViewY</xpath>
+    <value><researchViewY>0.80</researchViewY></value>
+  </Operation>
 
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Conquistador"]/label</xpath>
+    <value><label>frigate warship</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Conquistador"]/description</xpath>
+    <value><description>Build a frigate warship fitted with a heavy flak cannon and a large cargo bay. Its command horn supports nearby allies in combat. Its size makes it best suited to large bodies of water.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Conquistador"]/tab</xpath>
+    <value><tab>Vehicles</tab></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Conquistador"]/prerequisites</xpath>
+    <value><prerequisites><li>Ferny_SmallBoat</li><li>Fabrication</li></prerequisites></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Conquistador"]/researchViewX</xpath>
+    <value><researchViewX>3.00</researchViewX></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Conquistador"]/researchViewY</xpath>
+    <value><researchViewY>3.70</researchViewY></value>
+  </Operation>
 
-
-<!-- Warchief -->
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/label</xpath>
-                    <value>
-                        <label>warchief</label>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/tab</xpath>
-                    <value>
-                        <tab>Vehicles</tab>
-                    </value>
-                </Operation>
-
-<!-- Superchief -->
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Superchief"]/label</xpath>
-                    <value>
-                        <label>superchief</label>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Superchief"]/tab</xpath>
-                    <value>
-                        <tab>Vehicles</tab>
-                    </value>
-                </Operation>
-
-<!-- Avenger -->
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/label</xpath>
-                    <value>
-                        <label>heavy cargo helicopter</label>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/tab</xpath>
-                    <value>
-                        <tab>Vehicles</tab>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/prerequisites</xpath>
-                    <value>
-                        <prerequisites><li>VVE_Cherokee</li></prerequisites>
-                    </value>
-                </Operation>
-
-
-<!-- Conquistador -->
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Conquistador"]/label</xpath>
-                    <value>
-                        <label>frigate warship</label>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Conquistador"]/tab</xpath>
-                    <value>
-                        <tab>Vehicles</tab>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Conquistador"]/prerequisites</xpath>
-                    <value>
-                        <prerequisites><li>Ferny_SmallBoat</li></prerequisites>
-                    </value>
-                </Operation>
-
-
-
-                <!-- <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="VVE_ComplexVehicles"]/baseCost</xpath>
-                    <value>
-                        <baseCost>1500</baseCost>
-                    </value>
-                </Operation> -->
-
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/researchViewX</xpath>
-                    <value>
-                        <researchViewX>8.00</researchViewX>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/researchViewY</xpath>
-                    <value>
-                        <researchViewY>0.30</researchViewY>
-                    </value>
-                </Operation>
-
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Superchief"]/researchViewX</xpath>
-                    <value>
-                        <researchViewX>8.50</researchViewX>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Superchief"]/researchViewY</xpath>
-                    <value>
-                        <researchViewY>1.10</researchViewY>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/researchViewX</xpath>
-                    <value>
-                        <researchViewX>4.00</researchViewX>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/researchViewY</xpath>
-                    <value>
-                        <researchViewY>0.80</researchViewY>
-                    </value>
-                </Operation>
-
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Conquistador"]/researchViewX</xpath>
-                    <value>
-                        <researchViewX>3.00</researchViewX>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Conquistador"]/researchViewY</xpath>
-                    <value>
-                        <researchViewY>3.70</researchViewY>
-                    </value>
-                </Operation>
-
-
-
-
-
-
-
-
-<!-- Avenger / Heavy cargo helicopter -->
-
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JAHV_Avenger_Buildable"]/label</xpath>
-                    <value>
-                        <label>heavy cargo helicopter</label>
-                    </value>
-                </Operation>
-
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JAHV_Avenger_Buildable"]/description</xpath>
-                    <value>
-                        <description>TODO! A Large prototype heavy Municipal cargo marine helicopter based on old world designs. While this version does not have defencive weapons the large cargo bay allows users to load smaller vehicles within.</description>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/Vehicles.VehicleDef[defName="JAHV_Avenger"]/label</xpath>
-                    <value>
-                        <label>heavy cargo helicopter</label>
-                    </value>
-                </Operation>
-
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/Vehicles.VehicleDef[defName="JAHV_Avenger"]/description</xpath>
-                    <value>
-                        <description>TODO! A Large prototype heavy Municipal cargo marine helicopter based on old world designs. While this version does not have defencive weapons the large cargo bay allows users to load smaller vehicles within.</description>
-                    </value>
-                </Operation>
-
-
-<!-- Conquistador / Frigate warship -->
-
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JAHV_Conquistador_Blueprint"]/label</xpath>
-                    <value>
-                        <label>frigate warship</label>
-                    </value>
-                </Operation>
-
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JAHV_Conquistador_Blueprint"]/description</xpath>
-                    <value>
-                        <description>TODO! A modified small frigate warship with a heavy flak cannon and expansive cargo bay. The large seacraft displaces a lot of space and should be used in large bodys of water.</description>
-                    </value>
-                </Operation>
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/Vehicles.VehicleDef[defName="JAHV_Avenger"]/label</xpath>
-                    <value>
-                        <label>frigate warship</label>
-                    </value>
-                </Operation>
-
-                <Operation Class="PatchOperationReplace">
-                    <xpath>/Defs/Vehicles.VehicleDef[defName="JAHV_Avenger"]/description</xpath>
-                    <value>
-                        <description>TODO! A modified small frigate warship with a heavy flak cannon and expansive cargo bay. The large seacraft displaces a lot of space and should be used in large bodys of water.</description>
-                    </value>
-                </Operation>
-
-
-
-
-
-
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JASV_Warchief_Buildable"]/label</xpath>
+    <value><label>super-heavy tank</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JASV_Warchief_Buildable"]/description</xpath>
+    <value><description>A super-heavy tank armed with several guns. Its deployable low shield protects it from bullets and other incoming projectiles.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleDef[defName="JASV_Warchief"]/label</xpath>
+    <value><label>super-heavy tank</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleDef[defName="JASV_Warchief"]/description</xpath>
+    <value><description>A super-heavy tank armed with several guns. Its deployable low shield protects it from bullets and other incoming projectiles.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JASV_Warchief_Buildable"]/costList</xpath>
+    <value><VVE_EngineBlock>4</VVE_EngineBlock><VVE_CarAlternator>4</VVE_CarAlternator><VVE_CarExhaust>8</VVE_CarExhaust><VVE_CarSuspension>12</VVE_CarSuspension><VVE_CarFuelTank>4</VVE_CarFuelTank><VVE_CarTransmission>2</VVE_CarTransmission><VVE_CarRadiator>4</VVE_CarRadiator></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JASV_Superchief_Buildable"]/label</xpath>
+    <value><label>super-heavy assault tank</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JASV_Superchief_Buildable"]/description</xpath>
+    <value><description>A super-heavy tank fitted with explosive-round miniguns and autocannons for fighting large groups. It trades the standard model's low shield for additional ammunition and cargo space.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleDef[defName="JASV_Superchief"]/label</xpath>
+    <value><label>super-heavy assault tank</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleDef[defName="JASV_Superchief"]/description</xpath>
+    <value><description>A super-heavy tank fitted with explosive-round miniguns and autocannons for fighting large groups. It trades the standard model's low shield for additional ammunition and cargo space.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JASV_Superchief_Buildable"]/costList</xpath>
+    <value><VVE_EngineBlock>4</VVE_EngineBlock><VVE_CarAlternator>4</VVE_CarAlternator><VVE_CarExhaust>8</VVE_CarExhaust><VVE_CarSuspension>12</VVE_CarSuspension><VVE_CarFuelTank>4</VVE_CarFuelTank><VVE_CarTransmission>2</VVE_CarTransmission><VVE_CarRadiator>4</VVE_CarRadiator></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JAHV_Avenger_Buildable"]/label</xpath>
+    <value><label>heavy cargo helicopter</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JAHV_Avenger_Buildable"]/description</xpath>
+    <value><description>A heavy cargo helicopter based on old-world designs. It has no defensive weapons, but its large cargo bay can carry smaller vehicles.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleDef[defName="JAHV_Avenger"]/label</xpath>
+    <value><label>heavy cargo helicopter</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleDef[defName="JAHV_Avenger"]/description</xpath>
+    <value><description>A heavy cargo helicopter based on old-world designs. It has no defensive weapons, but its large cargo bay can carry smaller vehicles.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JAHV_Avenger_Buildable"]/costList</xpath>
+    <value><VVE_EngineBlock>2</VVE_EngineBlock><VVE_CarAlternator>2</VVE_CarAlternator><VVE_CarFuelTank>4</VVE_CarFuelTank><VVE_CarTransmission>2</VVE_CarTransmission></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JAHV_Conquistador_Blueprint"]/label</xpath>
+    <value><label>frigate warship</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JAHV_Conquistador_Blueprint"]/description</xpath>
+    <value><description>A frigate warship fitted with a heavy flak cannon and a large cargo bay. Its command horn supports nearby allies in combat. Its size makes it best suited to large bodies of water.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleDef[defName="JAHV_Conquistador"]/label</xpath>
+    <value><label>frigate warship</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleDef[defName="JAHV_Conquistador"]/description</xpath>
+    <value><description>A frigate warship fitted with a heavy flak cannon and a large cargo bay. Its command horn supports nearby allies in combat. Its size makes it best suited to large bodies of water.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JAHV_Conquistador_Blueprint"]/costList</xpath>
+    <value><VVE_EngineBlock>4</VVE_EngineBlock><VVE_CarAlternator>4</VVE_CarAlternator><VVE_CarFuelTank>4</VVE_CarFuelTank><VVE_CarTransmission>2</VVE_CarTransmission></value>
+  </Operation>
 </Patch>

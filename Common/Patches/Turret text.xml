@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Main Turret"]</xpath>
+    <value><gizmoLabel>Main turret</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Main Turret"]</xpath>
+    <value><label>Main turret</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Left AutoCannon"]</xpath>
+    <value><gizmoLabel>Left autocannon</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Left AutoCannon"]</xpath>
+    <value><label>Left autocannon</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Right AutoCannon"]</xpath>
+    <value><gizmoLabel>Right autocannon</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Right AutoCannon"]</xpath>
+    <value><label>Right autocannon</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Front Left AutoCannon"]</xpath>
+    <value><gizmoLabel>Front left autocannon</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Front Left AutoCannon"]</xpath>
+    <value><label>Front left autocannon</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Front Right AutoCannon"]</xpath>
+    <value><gizmoLabel>Front right autocannon</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Front Right AutoCannon"]</xpath>
+    <value><label>Front right autocannon</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Rear Left AutoCannon"]</xpath>
+    <value><gizmoLabel>Rear left autocannon</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Rear Left AutoCannon"]</xpath>
+    <value><label>Rear left autocannon</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Rear Right AutoCannon"]</xpath>
+    <value><gizmoLabel>Rear right autocannon</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Rear Right AutoCannon"]</xpath>
+    <value><label>Rear right autocannon</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Mounted Turret"]</xpath>
+    <value><gizmoLabel>Mounted turret</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Mounted Turret"]</xpath>
+    <value><label>Mounted turret</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Military Turret"]</xpath>
+    <value><gizmoLabel>Military turret</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Military Turret"]</xpath>
+    <value><label>Military turret</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Rocket Salvo"]</xpath>
+    <value><gizmoLabel>Rocket salvo</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Rocket Salvo"]</xpath>
+    <value><label>Rocket salvo</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Swarm Turret"]</xpath>
+    <value><gizmoLabel>Swarm turret</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Swarm Turret"]</xpath>
+    <value><label>Swarm turret</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Main Cannon"]</xpath>
+    <value><gizmoLabel>Main cannon</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Main Cannon"]</xpath>
+    <value><label>Main cannon</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Main Auto Cannon"]</xpath>
+    <value><gizmoLabel>Main autocannon</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Main Auto Cannon"]</xpath>
+    <value><label>Main autocannon</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Single Shot"]</xpath>
+    <value><gizmoLabel>Single shot</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Single Shot"]</xpath>
+    <value><label>Single shot</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//gizmoLabel[.="Fire Spew"]</xpath>
+    <value><gizmoLabel>Fire spew</gizmoLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[starts-with(defName, "VVE_") or starts-with(defName, "JASV_") or starts-with(defName, "JAHV_")]//label[.="Fire Spew"]</xpath>
+    <value><label>Fire spew</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Bulldog_MainTurret" or defName="Roadkill_MainTurret"]//label[.="Single Shot"]</xpath>
+    <value><label>Single shot</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/Vehicles.VehicleTurretDef[defName="Marshal_MountedTurret"]/label[.="Mounted Turret"]</xpath>
+    <value><label>Mounted turret</label></value>
+  </Operation>
+</Patch>

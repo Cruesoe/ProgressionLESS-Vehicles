@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_ClassicCarWreck"]/label</xpath>
+    <value><label>vintage car wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_ClassicCarWreck"]/description</xpath>
+    <value><description>An ancient, wrecked vintage car. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a vintage car.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_SupercarWreck"]/label</xpath>
+    <value><label>supercar wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_SupercarWreck"]/description</xpath>
+    <value><description>An ancient, wrecked supercar. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a supercar.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_BattleTankWreck"]/label</xpath>
+    <value><label>heavy tank wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_BattleTankWreck"]/description</xpath>
+    <value><description>An ancient, wrecked heavy tank. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a heavy tank.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_LightArmoredVehicleWreck"]/label</xpath>
+    <value><label>armored scout wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_LightArmoredVehicleWreck"]/description</xpath>
+    <value><description>An ancient, wrecked armored scout. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into an armored scout.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_OffroadJeepWreck"]/label</xpath>
+    <value><label>off-road jeep wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_OffroadJeepWreck"]/description</xpath>
+    <value><description>An ancient, wrecked off-road jeep. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into an off-road jeep.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_HelicopterWreck"]/label</xpath>
+    <value><label>military helicopter wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_HelicopterWreck"]/description</xpath>
+    <value><description>An ancient, wrecked military helicopter. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a military helicopter.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_TruckWreck"]/label</xpath>
+    <value><label>freight truck wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_TruckWreck"]/description</xpath>
+    <value><description>An ancient, wrecked freight truck. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a freight truck.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_ArtilleryWreck"]/label</xpath>
+    <value><label>SPG wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_ArtilleryWreck"]/description</xpath>
+    <value><description>An ancient, wrecked self-propelled gun. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into an SPG.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_CargoHelicopterWreck"]/label</xpath>
+    <value><label>cargo helicopter wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_CargoHelicopterWreck"]/description</xpath>
+    <value><description>An ancient, wrecked cargo helicopter. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a cargo helicopter.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_RefrigeratedTruckWreck"]/label</xpath>
+    <value><label>refrigerated truck wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_RefrigeratedTruckWreck"]/description</xpath>
+    <value><description>An ancient, wrecked refrigerated truck. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a refrigerated truck.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_InfantryFightingVehicleWreck"]/label</xpath>
+    <value><label>assault carrier wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_InfantryFightingVehicleWreck"]/description</xpath>
+    <value><description>An ancient, wrecked assault carrier. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into an assault carrier.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_RocketArtilleryWreck"]/label</xpath>
+    <value><label>missile artillery truck wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_RocketArtilleryWreck"]/description</xpath>
+    <value><description>An ancient, wrecked missile artillery truck. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a missile artillery truck.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_SiegePodWreck"]/label</xpath>
+    <value><label>heavy siege pod wreck</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="VVE_SiegePodWreck"]/description</xpath>
+    <value><description>An ancient, wrecked heavy siege pod. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a heavy siege pod.</description></value>
+  </Operation>
+</Patch>
