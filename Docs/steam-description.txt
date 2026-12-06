@@ -42,12 +42,14 @@ With Vanilla Vehicles Expanded - Tier 3, its projects are grouped too:
 [*][b]Military vehicles[/b]: assault carrier, armored scout, missile artillery truck, artillery tank and military helicopter
 [*][b]Sports cars[/b]: vintage car and supercar
 [/list]
+With Titan Vehicles, its two super-heavy tanks share one [b]Super-heavy tanks[/b] project, and the heavy cargo helicopter and frigate warship keep their own projects, after aircraft and boats.
 Everything stays in the same era, and still needs the other research it did before.
 
 [h2]Compatibility[/h2]
 Needs Vanilla Vehicles Expanded. Supports:
 [list]
 [*]Vanilla Vehicles Expanded - Tier 3
+[*]Titan Vehicles (Continued)
 [*]Vehicle Map Framework, with Ocean Expansion
 [*]Technical Map Vehicles
 [*]Vehicle Interior Framework

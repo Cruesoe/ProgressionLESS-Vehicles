@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JASV_Warchief_Buildable" or defName="JASV_Superchief_Buildable"]/costList/VVE_EngineBlock</xpath>
+    <value><EngineTurbine>4</EngineTurbine></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JAHV_Avenger_Buildable"]/costList/VVE_EngineBlock</xpath>
+    <value><EngineTurbine>2</EngineTurbine></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="JAHV_Conquistador_Blueprint"]/costList/VVE_EngineBlock</xpath>
+    <value><EngineHeavy>4</EngineHeavy></value>
+  </Operation>
+  <!-- Advanced engines only where the Tier 3 branch doesn't already lead there. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/prerequisites/li[.="VVE_BattleTanks"]</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Warchief"]/prerequisites</xpath>
+      <value><li>EngineAdvanced</li></value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/prerequisites/li[.="VVE_Cherokee"]</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="JAHV_RE_Avenger"]/prerequisites</xpath>
+      <value><li>EngineAdvanced</li></value>
+    </nomatch>
+  </Operation>
+</Patch>
