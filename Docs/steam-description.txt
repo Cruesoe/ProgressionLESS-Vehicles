@@ -43,6 +43,7 @@ With Vanilla Vehicles Expanded - Tier 3, its projects are grouped too:
 [*][b]Sports cars[/b]: vintage car and supercar
 [/list]
 With Titan Vehicles, its two super-heavy tanks share one [b]Super-heavy tanks[/b] project, and the heavy cargo helicopter and frigate warship keep their own projects, after aircraft and boats.
+With Alpha Vehicles - Early Cars, its early cars and car parts unlock with [b]Automobiles[/b] instead of their own project. With Alpha Vehicles - Age of Sail, its lateen sails and naval tactics projects move onto the Vehicles tab.
 Everything stays in the same era, and still needs the other research it did before.
 
 [h2]Compatibility[/h2]
@@ -59,6 +60,7 @@ Needs Vanilla Vehicles Expanded. Supports:
 [*]Engine Industries
 [*]HE-Ford B700 Bus '87, HE-Chevrolet Tahoe '07, HE-Ford F350 Ambulance '90 and HE-Ford Crown Victoria Police Interceptor '99
 [*]GTek's Vehicles - 1998 Subaru Forester
+[*]Alpha Vehicles - Early Cars and Alpha Vehicles - Age of Sail
 [*]Garage Doors Expanded and Boathouse
 [*]ProgressionLESS: Furniture and Progression: Furniture
 [*]Node Research

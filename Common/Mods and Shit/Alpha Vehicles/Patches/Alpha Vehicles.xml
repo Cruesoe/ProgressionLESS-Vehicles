@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="AV_EarlyCars"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/Vehicles.VehicleBuildDef[
+            defName="AV_BenzPatentMotorwagen_Blueprint"
+            or defName="AV_FordModelA_Blueprint"
+            or defName="AV_FordModelAAmbulance_Blueprint"
+            or defName="AV_FordModelAFireTruck_Blueprint"
+            or defName="AV_FordModelT_Blueprint"
+            or defName="AV_FordModelTVan_Blueprint"
+            or defName="AV_OldsmobileLightTonneau_Blueprint"
+            or defName="AV_OldsmobileModelRCurvedDash_Blueprint"
+            or defName="AV_RenaultTypeK_Blueprint"
+            or defName="AV_RollsRoyceSilverGhost_Blueprint"
+          ]/researchPrerequisites/li[.="AV_EarlyCars"]</xpath>
+          <value>
+            <li>VVE_BasicVehicles</li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[@Name="AV_EarlyCarPartsBase"]/recipeMaker/researchPrerequisite</xpath>
+          <value>
+            <researchPrerequisite>VVE_BasicVehicles</researchPrerequisite>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>/Defs/ResearchProjectDef[defName="AV_EarlyCars"]</xpath>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="AV_LateenSails"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/ResearchProjectDef[defName="AV_LateenSails" or defName="AV_NavalTactics"]/tab</xpath>
+          <value>
+            <tab>Vehicles</tab>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/ResearchProjectDef[defName="AV_LateenSails" or defName="AV_NavalTactics"]/researchViewY</xpath>
+          <value>
+            <researchViewY>4.50</researchViewY>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <!-- Removes the Alpha Vehicles tab once no project is left on it -->
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>/Defs[not(ResearchProjectDef[tab="AV_AlphaVehicles"])]/ResearchTabDef[defName="AV_AlphaVehicles"]</xpath>
+  </Operation>
+</Patch>
