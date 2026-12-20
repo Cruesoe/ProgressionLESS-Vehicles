@@ -42,10 +42,8 @@
       </li>
     </operations>
   </Operation>
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Vanilla Vehicles Expanded - Tier 3</li>
-    </mods>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/Vehicles.VehicleBuildDef[defName="VVE_Lightning_Blueprint"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationSetName">
@@ -79,10 +77,8 @@
       </operations>
     </match>
   </Operation>
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Vanilla Vehicles Expanded - Upgrades</li>
-    </mods>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_BangBus_UpgradeTree"]</xpath>
     <match Class="PatchOperationSetName">
       <xpath>/Defs/Vehicles.UpgradeTreeDef/nodes/li[key="Speed"]/ingredients/VVE_EngineBlock</xpath>
       <name>EngineLight</name>

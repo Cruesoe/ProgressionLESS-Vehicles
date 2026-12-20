@@ -170,10 +170,8 @@
       </costList>
     </value>
   </Operation>
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Engine Industries</li>
-    </mods>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="EngineMedium"]</xpath>
     <match Class="PatchOperationSetName">
       <xpath>/Defs/Vehicles.VehicleBuildDef[defName="HE_CT_Blueprint" or defName="HE_CTPD_Blueprint" or defName="HE_CTSO_Blueprint"]/costList/VVE_EngineBlock</xpath>
       <name>EngineMedium</name>
