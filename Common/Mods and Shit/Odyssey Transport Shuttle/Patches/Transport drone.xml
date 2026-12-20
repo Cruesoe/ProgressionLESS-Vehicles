@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="TransportDrones"]</xpath>
+    <value>
+      <tab>Vehicles</tab>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="TransportDrones"]/label</xpath>
+    <value>
+      <label>transport drone</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="TransportDrones"]/description</xpath>
+    <value>
+      <description>Build a lightweight orbital shuttle that carries 250 kg. Its efficient engines and short turnaround make it well suited to frequent long-distance flights.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="TransportDrones"]/researchViewX</xpath>
+    <value>
+      <researchViewX>6.00</researchViewX>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="TransportDrones"]/researchViewY</xpath>
+    <value>
+      <researchViewY>0.10</researchViewY>
+    </value>
+  </Operation>
+</Patch>

@@ -24,6 +24,11 @@
     <li IfModActive="he.fcvpi">Common/Mods and Shit/HE-Ford Crown Victoria Police Interceptor 99</li>
     <li IfModActive="aoba.motorization.engine">Common/Mods and Shit/Engine Industries</li>
     <li IfModActive="sarg.alphavehiclesearlycars,sarg.alphavehiclesageofsail">Common/Mods and Shit/Alpha Vehicles</li>
+    <li IfModActiveAll="ludeon.rimworld.odyssey,oskarpotocki.vanillavehiclesexpanded">Common/Mods and Shit/Odyssey</li>
+    <li IfModActiveAll="ludeon.rimworld.odyssey,oskarpotocki.vanillavehiclesexpanded,toshtaru.odyssey.transport.shuttle">Common/Mods and Shit/Odyssey Transport Shuttle</li>
+    <li IfModActiveAll="ludeon.rimworld.odyssey,oskarpotocki.vanillavehiclesexpanded,toshtaru.odyssey.transport.shuttle,ludeon.rimworld.biotech">Common/Mods and Shit/Odyssey Transport Shuttle Biotech</li>
+    <li IfModActiveAll="ludeon.rimworld.odyssey,oskarpotocki.vanillavehiclesexpanded,smallmine.heavyshuttle">Common/Mods and Shit/Orca Shuttle</li>
+    <li IfModActiveAll="ludeon.rimworld.odyssey,oskarpotocki.vanillavehiclesexpanded,det.odysseyadditions">Common/Mods and Shit/Odyssey Additions</li>
   </v1.6>
   <v1.7>
     <!-- Listed first so its patches run after every other folder's -->
@@ -49,5 +54,10 @@
     <li IfModActive="he.fcvpi">Common/Mods and Shit/HE-Ford Crown Victoria Police Interceptor 99</li>
     <li IfModActive="aoba.motorization.engine">Common/Mods and Shit/Engine Industries</li>
     <li IfModActive="sarg.alphavehiclesearlycars,sarg.alphavehiclesageofsail">Common/Mods and Shit/Alpha Vehicles</li>
+    <li IfModActiveAll="ludeon.rimworld.odyssey,oskarpotocki.vanillavehiclesexpanded">Common/Mods and Shit/Odyssey</li>
+    <li IfModActiveAll="ludeon.rimworld.odyssey,oskarpotocki.vanillavehiclesexpanded,toshtaru.odyssey.transport.shuttle">Common/Mods and Shit/Odyssey Transport Shuttle</li>
+    <li IfModActiveAll="ludeon.rimworld.odyssey,oskarpotocki.vanillavehiclesexpanded,toshtaru.odyssey.transport.shuttle,ludeon.rimworld.biotech">Common/Mods and Shit/Odyssey Transport Shuttle Biotech</li>
+    <li IfModActiveAll="ludeon.rimworld.odyssey,oskarpotocki.vanillavehiclesexpanded,smallmine.heavyshuttle">Common/Mods and Shit/Orca Shuttle</li>
+    <li IfModActiveAll="ludeon.rimworld.odyssey,oskarpotocki.vanillavehiclesexpanded,det.odysseyadditions">Common/Mods and Shit/Odyssey Additions</li>
   </v1.7>
 </loadFolders>

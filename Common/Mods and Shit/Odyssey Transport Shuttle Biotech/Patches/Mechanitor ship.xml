@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="MechanitorShuttles"]</xpath>
+    <value>
+      <tab>Vehicles</tab>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="MechanitorShuttles"]/label</xpath>
+    <value>
+      <label>mechanitor ship</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="MechanitorShuttles"]/description</xpath>
+    <value>
+      <description>Use basic subcores to coordinate a larger shuttle with a 1,000 kg payload. Its expanded fuel tanks support longer flights than a passenger shuttle.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="MechanitorShuttles"]/researchViewX</xpath>
+    <value>
+      <researchViewX>7.00</researchViewX>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="MechanitorShuttles"]/researchViewY</xpath>
+    <value>
+      <researchViewY>0.10</researchViewY>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="MechanitorShuttles"]/prerequisites/li[text()="Shuttles"]</xpath>
+    <value>
+      <li>TransportDrones</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="MechanitorShuttles"]/prerequisites</xpath>
+    <value>
+      <li>BasicMechtech</li>
+    </value>
+  </Operation>
+</Patch>
