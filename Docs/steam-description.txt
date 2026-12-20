@@ -10,12 +10,13 @@
 [*]Places Ocean Expansion's sailing research in the Neolithic and Medieval eras.
 [*]With Engine Industries, ties its engines to vehicle research.
 [*]With Odyssey, moves the shuttle onto the Transport tab as the passenger shuttle, after aircraft and fabrication, along with Odyssey Transport Shuttle's transport drone and mechanitor ship.
+[*]With Odyssey, Odyssey Additions' freighter and Orca Shuttle's Orca unlock with the passenger shuttle; the Orca also needs advanced fabrication.
 [*]Gives the HE vehicles, the B700 bus, Tahoe, F350, Crown Victoria and Forester, build costs that use Vanilla Vehicles Expanded's car parts.
 [*]Hides Trauma Team Missions' Zetatech shuttle from the Architect menu.
 [/list]
 
 [h2]Why "LESS"?[/h2]
-Progression: Vehicles adds up to [b]38 research projects[/b] depending on your mods. This fork cuts that to [b]at most 20[/b]:
+Progression: Vehicles adds up to [b]38 research projects[/b] depending on your mods. This fork cuts that to [b]at most 19[/b]:
 [list]
 [*][b]Gangplank[/b] (Neolithic, with Ocean Expansion)
 [*][b]Crow's nest[/b] and [b]Grappling launcher[/b] (Medieval, with Ocean Expansion)
@@ -33,7 +34,6 @@ Progression: Vehicles adds up to [b]38 research projects[/b] depending on your m
 [*][b]Motorhome[/b] (Industrial, with Vehicle Interior Framework)
 [*][b]Mobile platforms[/b] (Industrial, with Vehicle Map Framework): platform logistics and upgrades
 [*][b]Advanced engines[/b] (Industrial, with Engine Industries): heavy and jet engines
-[*][b]Cargo shuttles[/b] (Spacer, with Odyssey and Orca Shuttle or Odyssey Additions): the Orca and the freighter
 [/list]
 Everything else unlocks with the research it already builds on:
 [list]
