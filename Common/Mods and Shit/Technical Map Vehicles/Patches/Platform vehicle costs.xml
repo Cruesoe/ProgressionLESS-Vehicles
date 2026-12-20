@@ -80,10 +80,8 @@
     </value>
   </Operation>
 
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Engine Industries</li>
-    </mods>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="EngineMedium"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationSetName">

@@ -47,7 +47,7 @@
   <ResearchProjectDef>
     <defName>Ferny_SmallVan</defName>
     <label>vans and buses</label>
-    <description>Build vehicles that carry many people: minivans and vans with high passenger space, and, with the right mods, passenger buses and light utility jeeps. They do best on paved roads and struggle in hills, snow and winter.</description>
+    <description>Build vehicles that carry many people: minivans and vans with high passenger space, and, with the right mods, passenger buses, ambulances and light utility jeeps. They do best on paved roads and struggle in hills, snow and winter.</description>
     <baseCost>1000</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>Vehicles</tab>
